@@ -15,7 +15,7 @@
 | :---: | :---: |
 | ![Cover](docs/cover.jpg) | ![Scene](docs/scene.jpg) |
 
-*Real screenshots of a page generated for the name “Alex”.*
+*Real screenshots: the cover with the default “Dear Friend”, and the 3D scene generated for the name “Alex”.*
 
 ## ✨ What makes it special
 
