@@ -1,10 +1,32 @@
 # Christmas Tree · Personalized Cover Generator
 
-> Put someone's name into a sparkling 3D Christmas tree and generate a personalized `Merry Christmas {Name}` greeting page — a single HTML file you can send to friends on any chat app.
+> **Give someone a Christmas scene of their own.**
+>
+> Type a name, press Enter, and a sparkling 3D Christmas tree becomes *their* Christmas page — a gold shimmering name beneath *Merry Christmas*, a greeting written just for them, a winter wish signed with their name. Exported as one self-contained HTML file, ready to send to someone you love.
 
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue?logo=python&logoColor=white)
 ![Dependencies](https://img.shields.io/badge/dependencies-none-success)
+![Output](https://img.shields.io/badge/output-single%20HTML%20file-orange)
 ![License](https://img.shields.io/badge/license-MIT-green)
+
+## ✨ What makes it special
+
+- **A name that glows.** The name appears under *Merry Christmas* in gold serif italic, wrapped in a soft breathing glow — the first thing they see when the page opens.
+- **A greeting that is theirs.** The cover wish, the scene subtitle and even the browser tab title all carry their name.
+- **A scene worth exploring.** Behind the cover waits an interactive 3D Christmas tree built with React Three Fiber / Three.js: drag to rotate, scroll to zoom, hold to make the starlight bloom. A countdown, gift boxes and ornaments, a reindeer pulling a sleigh, a memory album, local music and even camera-based gesture control are part of the experience.
+- **A gift that travels lightly.** Everything ships in a single HTML file. Pack the fonts with `--offline` and it works without internet — on a laptop, a phone, anywhere. No install, no server, no account.
+- **Built to behave.** Standard library only, safe unique-anchor injection, proper escaping, concurrent font downloads with retries and graceful fallbacks. It refuses to write a broken page rather than guess.
+
+## 🎁 What the page can do
+
+| | |
+| --- | --- |
+| **Cover** | Golden name line under *Merry Christmas*, personalized greeting, personal subtitle |
+| **3D scene** | Sparkling Christmas tree, starlight particles, gift boxes & ornaments, countdown |
+| **Play** | Drag to rotate · scroll to zoom · hold to make the stars bloom |
+| **Extras** | Memory album (photos stay in your browser), local music, camera gesture control, reindeer & sleigh animation |
+| **Modes** | Christmas Tree · Starlight Drift — switchable in Display Mode |
+| **Sharing** | One self-contained HTML file; fully offline after `--offline` font packing |
 
 ## What it does
 
