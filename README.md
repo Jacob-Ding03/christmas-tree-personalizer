@@ -9,6 +9,9 @@
 ![Output](https://img.shields.io/badge/output-single%20HTML%20file-orange)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-open%20the%20page-ff69b4)](https://jacob-ding03.github.io/christmas-tree-personalizer/)
+[![CI](https://github.com/Jacob-Ding03/christmas-tree-personalizer/actions/workflows/ci.yml/badge.svg)](https://github.com/Jacob-Ding03/christmas-tree-personalizer/actions/workflows/ci.yml)
+
 ## Preview
 
 | Cover | 3D Scene |
@@ -55,18 +58,25 @@ The result is a **single self-contained HTML file**. Double-click to open it, or
 | --- | --- |
 | `christmas_tree_personalizer.py` | Main script: injects the name, packs fonts, writes the output (the core code of this repo) |
 | `christmas_tree_base.html` | The 3D Christmas tree base page (read-only template; **never modified**) |
+| `docs/index.html` | Live demo page served by GitHub Pages (generated for “Dear Friend”) |
 | `docs/cover.jpg`, `docs/scene.jpg` | Real screenshots of the generated page |
+| `tests/test_generator.py` | Unit tests (standard-library `unittest`) |
+| `.github/workflows/ci.yml` | CI: unit tests on Python 3.8 / 3.12 + end-to-end smoke test |
+| `AGENTS.md` | Guide for AI coding agents |
+| `SECURITY.md` | Security policy and reporting process |
 | `LICENSE` | MIT license |
 
 ## Quick start
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/Jacob-Ding03/christmas-tree-personalizer.git
 cd christmas-tree-personalizer
 python3 christmas_tree_personalizer.py
 ```
 
 Enter a name when prompted (or press Enter for `Dear Friend`).
+
+> No install? Open the [live demo](https://jacob-ding03.github.io/christmas-tree-personalizer/) in your browser to see the page first.
 
 The output is saved to your **Desktop** as `christmas_tree_{name}.html` and opens in your browser for preview.
 
@@ -98,6 +108,7 @@ python3 christmas_tree_personalizer.py --no-browser --no-offline
 - **Offline font packing**: `--offline` downloads the Google Fonts Latin files and inlines them as base64 into the HTML. The huge Chinese font (Noto Serif SC) is skipped in favor of system fonts to keep the file small. If the network fails, it falls back to online font links automatically.
 - **Concurrent downloads with retries**: fonts are fetched by a thread pool, with 3 retries and exponential backoff.
 - **Nice details**: ASCII names are automatically capitalized; an empty name falls back to `Dear Friend`.
+- **Tested**: unit tests plus an end-to-end smoke run on Python 3.8 and 3.12 through GitHub Actions.
 
 ## Requirements
 
