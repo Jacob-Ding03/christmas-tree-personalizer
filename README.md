@@ -9,6 +9,14 @@
 ![Output](https://img.shields.io/badge/output-single%20HTML%20file-orange)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
+## Preview
+
+| Cover | 3D Scene |
+| :---: | :---: |
+| ![Cover](docs/cover.jpg) | ![Scene](docs/scene.jpg) |
+
+*Real screenshots of a page generated for the name “Alex”.*
+
 ## ✨ What makes it special
 
 - **A name that glows.** The name appears under *Merry Christmas* in gold serif italic, wrapped in a soft breathing glow — the first thing they see when the page opens.
@@ -47,6 +55,7 @@ The result is a **single self-contained HTML file**. Double-click to open it, or
 | --- | --- |
 | `christmas_tree_personalizer.py` | Main script: injects the name, packs fonts, writes the output (the core code of this repo) |
 | `christmas_tree_base.html` | The 3D Christmas tree base page (read-only template; **never modified**) |
+| `docs/cover.jpg`, `docs/scene.jpg` | Real screenshots of the generated page |
 | `LICENSE` | MIT license |
 
 ## Quick start
