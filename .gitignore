@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Generated output (one personalized page per run)
+christmas_tree_*.html
+!christmas_tree_base.html
+
+# IDE
+.idea/
+.vscode/
